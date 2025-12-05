@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/drive/1-ogE-E1ukKt4PZ9rVXb9AU
 3. Run the app:
    `npm run dev`
 # attendence-project
+# attendence-project
